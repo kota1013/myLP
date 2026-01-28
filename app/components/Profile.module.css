@@ -1,0 +1,179 @@
+.profile {
+  background: linear-gradient(180deg, #f9fafb 0%, #ffffff 100%);
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: #1f2937;
+  margin-bottom: 3rem;
+}
+
+.profileCard {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.profileHeader {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+  padding: 3rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  color: white;
+}
+
+.profileImagePlaceholder {
+  flex-shrink: 0;
+}
+
+.imagePlaceholder {
+  width: 120px;
+  height: 120px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.profileBasic {
+  flex: 1;
+}
+
+.name {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.nameKana {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.title2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.org {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+.profileContent {
+  padding: 2.5rem;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: 1.3rem;
+  color: #1e40af;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  border-left: 4px solid #3b82f6;
+  padding-left: 1rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.listItem {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.bullet {
+  color: #3b82f6;
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  margin-top: 0.4rem;
+}
+
+.industries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.industryTag {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.stance {
+  background-color: #f9fafb;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+}
+
+.stance p {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.stance p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .profile {
+    padding: 60px 20px;
+  }
+
+  .profileHeader {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1.5rem;
+  }
+
+  .name {
+    font-size: 1.75rem;
+  }
+
+  .profileContent {
+    padding: 2rem 1.5rem;
+  }
+
+  .industries {
+    justify-content: center;
+  }
+}
